@@ -1,0 +1,2170 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+   <head>
+      <meta content='width=device-width, initial-scale=1.0' name='viewport'/>
+      <link crossorigin='anonymous' href='https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/themes/prism.min.css' integrity='sha512-tN7Ec6zAFaVSG3TpNAKtk4DOHNpSwKHxxrsiw4GHKESGPs5njn/0sMCUMl2svV4wo4BK/rCP7juYz+zx+l6oeQ==' referrerpolicy='no-referrer' rel='stylesheet'/>
+      <script>
+         MathJax = {
+           tex: {
+             inlineMath: [[&#39;$&#39;, &#39;$&#39;], [&#39;\\(&#39;, &#39;\\)&#39;]]
+           }
+         };
+      </script>
+      <script async='async' id='MathJax-script' src='https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js'/>
+      <style>
+         #back2Top {
+         display: inline-flex;
+         align-items: center;
+         justify-content: center;
+         gap: 4px;
+         width: 84px;
+         height: 26px;
+         overflow: hidden;
+         z-index: 999;
+         opacity: 0;
+         visibility: hidden;
+         pointer-events: none;
+         cursor: pointer;
+         position: fixed;
+         bottom: 40px;
+         right: 6%;
+         background-color: #DDD;
+         color: #555;
+         text-align: center;
+         font-size: 12px;
+         text-decoration: none;
+         border-radius: 3px;
+         border: 2px double #333;
+         transition: opacity 0.25s ease, visibility 0.25s ease, background-color 0.2s ease, color 0.2s ease;
+         }
+         #back2Top::after {
+         content: &quot;&quot;;
+         display: inline-block;
+         width: 10px;
+         height: 10px;
+         background: no-repeat center / contain url(&quot;data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 12 12&#39;%3E%3Cpath d=&#39;M2 8l4-4 4 4&#39; fill=&#39;none&#39; stroke=&#39;%23555555&#39; stroke-width=&#39;1.8&#39; stroke-linecap=&#39;round&#39; stroke-linejoin=&#39;round&#39;/%3E%3C/svg%3E&quot;);
+         }
+         #back2Top.show {
+         opacity: 1;
+         visibility: visible;
+         pointer-events: auto;
+         }
+         #back2Top:hover {
+         background-color: #DDF;
+         color: #000;
+         }
+         #back2Top:hover::after {
+         background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 12 12&#39;%3E%3Cpath d=&#39;M2 8l4-4 4 4&#39; fill=&#39;none&#39; stroke=&#39;%23000000&#39; stroke-width=&#39;1.8&#39; stroke-linecap=&#39;round&#39; stroke-linejoin=&#39;round&#39;/%3E%3C/svg%3E&quot;);
+         }
+      </style>
+      <script>
+         //<![CDATA[
+         /* Scroll to top when arrow up clicked (Vanilla JS) */
+         document.addEventListener('DOMContentLoaded', function() {
+             var back2Top = document.getElementById('back2Top');
+             if (!back2Top) return;
+
+             var toggleBack2Top = function() {
+                 if (window.scrollY > 100) {
+                     back2Top.classList.add('show');
+                 } else {
+                     back2Top.classList.remove('show');
+                 }
+             };
+
+             window.addEventListener('scroll', toggleBack2Top, { passive: true });
+             toggleBack2Top();
+
+             back2Top.addEventListener('click', function(event) {
+                 event.preventDefault();
+                 window.scrollTo({ top: 0, behavior: 'smooth' });
+             });
+         });
+         //]]>
+      </script>
+      <b:include data='blog' name='all-head-content'/>
+      <title>
+         <data:blog.pageTitle/>
+      </title>
+      <b:skin><![CDATA[
+/*
+-----------------------------------------------
+Blogger Template Style
+Name:     Rounders (Modern Responsive Narrow Refactor)
+Original: 27 Feb 2004 by Blogger Team
+----------------------------------------------- */
+
+/* Variable definitions
+  ====================
+   <Variable name="mainBgColor" description="Main Background Color"
+             type="color" default="#fff" value="#ffffff">
+   <Variable name="mainTextColor" description="Text Color" type="color"
+             default="#333" value="#333333">
+   <Variable name="postTitleColor" description="Post Title Color" type="color"
+             default="#333" value="#333333">
+   <Variable name="dateHeaderColor" description="Date Header Color"
+             type="color" default="#357" value="#335577">
+   <Variable name="borderColor" description="Post Border Color" type="color"
+             default="#bbb" value="#bbbbbb">
+
+   <Variable name="mainLinkColor" description="Link Color" type="color"
+             default="#258" value="#225588">
+   <Variable name="mainVisitedLinkColor" description="Visited Link Color"
+             type="color" default="#666" value="#666666">
+
+   <Variable name="titleBgColor" description="Page Header Background Color"
+             type="color" default="#456" value="#445566">
+   <Variable name="titleTextColor" description="Blog Title Color"
+             type="color" default="#fff" value="#ffffff">
+
+   <Variable name="topSidebarHeaderColor"
+             description="Top Sidebar Title Color"
+             type="color" default="#234" value="#223344">
+   <Variable name="topSidebarBgColor"
+             description="Top Sidebar Background Color"
+             type="color" default="#cdc" value="#ccddcc">
+   <Variable name="topSidebarTextColor" description="Top Sidebar Text Color"
+             type="color" default="#345" value="#334455">
+   <Variable name="topSidebarLinkColor" description="Top Sidebar Link Color"
+             type="color" default="#258" value="#225588">
+   <Variable name="topSidebarVisitedLinkColor"
+             description="Top Sidebar Visited Link Color"
+             type="color" default="#258" value="#225588">
+
+   <Variable name="bodyFont" description="Text Font" type="font"
+             default="normal normal 100% 'Trebuchet MS',Verdana,Arial,Sans-serif" value="normal normal 100% &#39;Trebuchet MS&#39;,Verdana,Arial,Sans-serif">
+   <Variable name="pageTitleFont" description="Blog Title Font" type="font"
+             default="normal bold 200% 'Trebuchet MS',Verdana,Arial,Sans-serif" value="normal bold 200% &#39;Trebuchet MS&#39;,Verdana,Arial,Sans-serif">
+   <Variable name="descriptionFont" description="Blog Description Font" type="font"
+             default="normal normal 100% 'Trebuchet MS',Verdana,Arial,Sans-serif" value="normal normal 100% &#39;Trebuchet MS&#39;,Verdana,Arial,Sans-serif">
+   <Variable name="headerFont" description="Sidebar Title Font" type="font"
+             default="normal bold 100% 'Trebuchet MS',Verdana,Arial,Sans-serif" value="normal bold 100% &#39;Trebuchet MS&#39;,Verdana,Arial,Sans-serif">
+   <Variable name="postTitleFont" description="Post Title Font" type="font"
+             default="normal bold 135% 'Trebuchet MS',Verdana,Arial,Sans-serif" value="normal bold 135% &#39;Trebuchet MS&#39;,Verdana,Arial,Sans-serif">
+   <Variable name="startSide" description="Start side in blog language"
+             type="automatic" default="left">
+   <Variable name="endSide" description="End side in blog language"
+             type="automatic" default="right">
+   <Variable name="bodyWidth" description="Classic narrow content width"
+             type="automatic" default="740px">
+   <Variable name="sideWidth" description="Sidebar width on desktop"
+             type="automatic" default="240px">
+   <Variable name="borderRadi" description="Border radius"
+             type="automatic" default="6px">
+*/
+
+/* Base & Reset
+----------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  background: #aba;
+  margin: 0;
+  color: $mainTextColor;
+  font: $bodyFont;
+  font-size: 13.5px;
+  line-height: 1.55;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Links
+----------------------------------------------- */
+a:link {
+  color: $mainLinkColor;
+  transition: color 0.25s ease, background-color 0.25s ease;
+}
+a:visited {
+  color: $mainVisitedLinkColor;
+}
+a:hover {
+  color: $mainVisitedLinkColor;
+}
+a img {
+  border-width: 0;
+}
+
+/* Page Structure (Classic Narrow Rounders: 485px + 15px + 240px = 740px)
+----------------------------------------------- */
+#outer-wrapper {
+  width: 100%;
+  max-width: calc($bodyWidth + 28px);
+  margin: 0 auto;
+  padding: 20px 14px 24px;
+  text-align: $startSide;
+}
+
+#crosscol:empty {
+  display: none;
+}
+#crosscol {
+  margin-top: 15px;
+  text-align: center;
+}
+
+#content-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) $sideWidth;
+  gap: 15px;
+  align-items: start;
+  margin: 15px 0;
+}
+
+#main-wrapper {
+  min-width: 0;
+  background: $mainBgColor;
+  border: 3px solid #8899AA;
+  border-radius: $borderRadi;
+  padding: 10px 0 12px;
+  color: $mainTextColor;
+  overflow-wrap: break-word;
+}
+
+.main .widget {
+  margin-top: 4px;
+  padding: 0 13px;
+}
+
+.main .Blog {
+  margin: 0;
+  padding: 0;
+}
+
+#sidebar-wrapper {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 97%;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+/* Blog Header
+----------------------------------------------- */
+#header-wrapper {
+  background: $titleBgColor;
+  border-radius: $borderRadi;
+  padding: 10px 18px 12px;
+  color: $titleTextColor;
+}
+
+#header h1 {
+  margin: 0;
+  padding: 8px 18px 0;
+  line-height: 1.2;
+  font: $pageTitleFont;
+}
+
+#header a,
+#header a:visited {
+  text-decoration: none;
+  color: $titleTextColor;
+}
+
+#header .description {
+  margin: 0;
+  padding: 5px 18px 6px;
+  line-height: 1.5;
+  font: $descriptionFont;
+}
+
+#header-inner img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Posts (Signature Rounders Dotted Grid)
+----------------------------------------------- */
+h2.date-header {
+  margin: 0 28px 0 43px;
+  font-size: 85%;
+  line-height: 2;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: $dateHeaderColor;
+}
+
+.post {
+  margin: 0.3em 0 25px;
+  padding: 0 13px;
+  border-top: 1px dotted $borderColor;
+  border-bottom: 1px dotted $borderColor;
+}
+
+.post h3 {
+  position: relative;
+  margin: 0;
+  line-height: 1.45;
+  display: block;
+  border: 1px dotted $borderColor;
+  border-width: 0 1px 1px;
+  padding: 4px 14px 4px 29px;
+  color: $postTitleColor;
+  font: $postTitleFont;
+}
+
+.post h3::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 10px;
+  top: 0.55em;
+  width: 11px;
+  height: 11px;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 1.5L9 6l-6 4.5z' fill='%238899aa'/%3E%3C/svg%3E");
+}
+
+.post h3 a,
+.post h3 a:visited {
+  text-decoration: none;
+  color: $postTitleColor;
+}
+
+.post h3 a:hover {
+  color: $mainLinkColor;
+}
+
+.post-body {
+  border: 1px dotted $borderColor;
+  border-width: 0 1px;
+  padding: 10px 14px 8px 29px;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.post-body blockquote {
+  line-height: 1.4;
+}
+
+/* Responsive Media, Code (Prism) & MathJax Safeguards */
+.post-body img,
+table.tr-caption-container {
+  max-width: 100%;
+  height: auto;
+  margin: 0 0 6px;
+  padding: 4px;
+  border: 1px solid $borderColor;
+}
+
+.tr-caption-container img {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-body iframe,
+.post-body video {
+  max-width: 100%;
+}
+
+.post-body pre {
+  max-width: 100%;
+  overflow-x: auto;
+  border-radius: 3px;
+  font-size: 12.5px;
+}
+
+.post-body mjx-container[display="true"] {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+
+.post-body table:not(.tr-caption-container) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+blockquote {
+  margin: 0.75em 0;
+  border-top: 1px dotted $borderColor;
+  border-bottom: 1px dotted $borderColor;
+  padding: 5px 15px;
+  color: $dateHeaderColor;
+}
+
+.post blockquote p {
+  margin: 0.5em 0;
+}
+
+.jump-link {
+  border-inline: 1px dotted $borderColor;
+  padding: 0 14px 10px 29px;
+}
+
+/* Post Footer & Pure CSS SVG Action Icons
+----------------------------------------------- */
+.post-footer {
+  background: #ded;
+  margin: 0;
+  padding: 5px 14px 5px 29px;
+  border: 1px dotted $borderColor;
+  border-bottom-width: 0;
+  font-size: 93%;
+  line-height: 1.5;
+  color: #555;
+}
+
+.post-footer p {
+  margin: 0;
+}
+
+.post-footer-line-1 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 8px;
+}
+
+.post-footer-line-1 .post-comment-link {
+  margin-inline-start: auto;
+}
+
+.post-footer-line-2,
+.post-footer-line-3 {
+  margin-top: 2px;
+}
+
+.post-footer a {
+  color: $mainLinkColor;
+}
+
+.post-footer a:hover {
+  color: $mainVisitedLinkColor;
+}
+
+a.comment-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+a.comment-link::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23335577'%3E%3Cpath d='M2 2h12a1 1 0 0 1 1 1v7.5a1 1 0 0 1-1 1H6.2L3 14.5v-3H2a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z'/%3E%3C/svg%3E");
+}
+
+.post-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.post-icons .icon-action-link,
+.comment-delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.icon-edit,
+.icon-email,
+.icon-delete,
+.icon-rss,
+.icon-caret-right,
+.icon-caret-down {
+  display: inline-block;
+  flex-shrink: 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.icon-edit {
+  width: 14px;
+  height: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23335577'%3E%3Cpath d='M12.1 1.9a1.5 1.5 0 0 1 2.1 2.1l-8.9 8.9-3.2.8.8-3.2 9.2-8.6zm-.7 2.1L4.2 11.2l-.4 1.4 1.4-.4 7.2-7.2-1-1z'/%3E%3C/svg%3E");
+}
+
+.icon-email {
+  width: 14px;
+  height: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23335577'%3E%3Cpath d='M1.5 3h13a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-13a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm.5 1.8V12h12V4.8L8 8.9 2 4.8zm.8-.8L8 7.5 13.2 4H2.8z'/%3E%3C/svg%3E");
+}
+
+.icon-delete {
+  width: 13px;
+  height: 13px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23335577'%3E%3Cpath d='M5.5 2V1h5v1H14v1.5H2V2h3.5zM3.5 5h9l-.7 9.5a1 1 0 0 1-1 .9H5.2a1 1 0 0 1-1-.9L3.5 5zm3 2v5.5h1.2V7H6.5zm2.8 0v5.5h1.2V7H9.3z'/%3E%3C/svg%3E");
+}
+
+.icon-rss {
+  width: 13px;
+  height: 13px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23e67e22'/%3E%3Ccircle cx='4.5' cy='11.5' r='1.5' fill='%23ffffff'/%3E%3Cpath d='M3 7a6 6 0 0 1 6 6h2a8 8 0 0 0-8-8v2zm0-3.5A9.5 9.5 0 0 1 12.5 13h2A11.5 11.5 0 0 0 3 1.5v2z' fill='%23ffffff'/%3E%3C/svg%3E");
+}
+
+.icon-caret-right {
+  width: 10px;
+  height: 10px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3 1.5L7 5l-4 3.5z' fill='%23335577'/%3E%3C/svg%3E");
+}
+
+.icon-caret-down {
+  width: 10px;
+  height: 10px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1.5 3L5 7l3.5-4z' fill='%23335577'/%3E%3C/svg%3E");
+}
+
+/* Pager & Feeds */
+#blog-pager {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 13px;
+  text-align: center;
+  font-size: 95%;
+}
+
+#blog-pager-newer-link {
+  justify-self: start;
+}
+
+#blog-pager .home-link {
+  justify-self: center;
+}
+
+#blog-pager-older-link {
+  justify-self: end;
+}
+
+.feed-links {
+  line-height: 2.2;
+  padding: 0 13px;
+  font-size: 92%;
+}
+
+/* Comments
+----------------------------------------------- */
+#comments {
+  margin: -25px 13px 0;
+  border: 1px dotted $borderColor;
+  border-width: 0 1px 1px;
+  padding: 20px 0 15px;
+}
+
+#comments h4 {
+  margin: 0 0 10px;
+  padding: 0 14px 4px 29px;
+  border-bottom: 1px dotted $borderColor;
+  font-size: 115%;
+  line-height: 1.4;
+  color: $postTitleColor;
+}
+
+.comments .comments-content .comment-thread {
+  text-align: justify;
+  margin: 8px 8px;
+}
+
+#comments-block {
+  margin: 0 15px 0 9px;
+}
+
+.comment-author {
+  margin: 0.6em 0 0.3em;
+  padding-inline-start: 20px;
+  font-weight: bold;
+  position: relative;
+}
+
+.comment-author::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 2px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23335577'%3E%3Cpath d='M2 2h12a1 1 0 0 1 1 1v7.5a1 1 0 0 1-1 1H6.2L3 14.5v-3H2a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z'/%3E%3C/svg%3E");
+}
+
+.comment-body {
+  margin: 0 0 1em;
+  padding-inline-start: 20px;
+}
+
+.comment-body p {
+  margin: 0 0 0.5em;
+}
+
+.comment-footer {
+  margin: 0 0 0.5em;
+  padding: 0 0 0.75em 20px;
+}
+
+.comment-footer a:link {
+  color: #333;
+}
+
+.deleted-comment {
+  font-style: italic;
+  color: gray;
+}
+
+.comment-form {
+  padding: 0 10px 0 20px;
+}
+
+#comments .comment-form h4 {
+  padding-inline-start: 0;
+}
+
+/* Sidebar Cards (Direct Section Styling)
+----------------------------------------------- */
+#sidebartop {
+  background: $topSidebarBgColor;
+  border-radius: $borderRadi;
+  padding: 12px 14px;
+  color: $topSidebarTextColor;
+}
+
+#sidebartop h2 {
+  line-height: 1.5;
+  color: $topSidebarHeaderColor;
+  border-bottom: 1px dotted $topSidebarHeaderColor;
+  margin-bottom: 0.5em;
+  font: $headerFont;
+}
+
+#sidebartop a {
+  color: $topSidebarLinkColor;
+}
+
+#sidebartop a:hover,
+#sidebartop a:visited {
+  color: $topSidebarVisitedLinkColor;
+}
+
+#sidebar {
+  background: $mainBgColor;
+  border-radius: $borderRadi;
+  padding: 12px 14px;
+  color: $mainTextColor;
+}
+
+#sidebar h2 {
+  color: $postTitleColor;
+  border-bottom: 1px dotted $postTitleColor;
+}
+
+.sidebar .widget {
+  margin: 0 0 1.35em;
+  padding: 0;
+}
+
+.sidebar .widget:last-child {
+  margin-bottom: 0;
+}
+
+.widget-content {
+  margin-top: 0.45em;
+}
+
+.sidebar h2 {
+  margin: 0;
+  padding: 0 0 0.25em;
+  line-height: 1.5;
+  font: $headerFont;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin: 0 0 0.9em;
+  padding: 0;
+}
+
+.sidebar ul li {
+  position: relative;
+  margin: 0 0 3px;
+  padding: 0 0 3px 15px;
+  border-bottom: 1px dotted $borderColor;
+  line-height: 1.45;
+}
+
+.sidebar ul li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 2px;
+  top: 0.42em;
+  width: 8px;
+  height: 8px;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2.5 1.5L7.5 5l-5 3.5z' fill='%238899aa'/%3E%3C/svg%3E");
+}
+
+.sidebar ul.hierarchy li::before {
+  content: none;
+}
+
+.sidebar ul.hierarchy li {
+  padding-inline-start: 0;
+  border-bottom: none;
+}
+
+.sidebar p {
+  margin: 0 0 0.6em;
+}
+
+.sidebar .clear,
+.main .widget .clear {
+  clear: both;
+}
+
+/* Profile Widget */
+.profile-img {
+  float: $startSide;
+  margin: 4px 8px 6px 0;
+  border: 3px solid $topSidebarTextColor;
+  border-radius: 3px;
+}
+
+.profile-datablock {
+  margin: 0 0 0.5em;
+  padding-top: 4px;
+}
+
+.profile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: bold;
+}
+
+.profile-link::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23223344'%3E%3Ccircle cx='8' cy='5' r='3'/%3E%3Cpath d='M2 14c0-3.3 2.7-5 6-5s6 1.7 6 5H2z'/%3E%3C/svg%3E");
+}
+
+.profile-textblock {
+  clear: both;
+  margin: 6px 0 0;
+}
+
+/* Search & Subscribe Widgets */
+table.gsc-search-box {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td.gsc-input {
+  width: 100%;
+  padding-inline-end: 6px;
+}
+
+input.gsc-input {
+  width: 100%;
+  padding: 4px 6px;
+  border: 1px solid $borderColor;
+  border-radius: 3px;
+  font: inherit;
+}
+
+input.gsc-search-button {
+  padding: 4px 9px;
+  border: 1px solid $titleBgColor;
+  border-radius: 3px;
+  background: $titleBgColor;
+  color: $titleTextColor;
+  cursor: pointer;
+  font: inherit;
+  font-size: 92%;
+}
+
+.Subscribe .widget-content {
+  overflow-x: auto;
+}
+
+.subscribe-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.feed-reader-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0 4px 16px;
+}
+
+.feed-reader-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Footer
+----------------------------------------------- */
+#footer-wrapper {
+  background: $titleBgColor;
+  border-radius: $borderRadi;
+  padding: 10px 14px;
+  color: $titleTextColor;
+  font-size: 92%;
+}
+
+#footer hr {
+  display: none;
+}
+
+#footer p {
+  margin: 0;
+}
+
+#footer a {
+  color: $titleTextColor;
+}
+
+#footer .widget-content {
+  margin: 0;
+}
+
+/* Responsive Breakpoints (Single Column on Narrow Screens)
+----------------------------------------------- */
+@media (max-width: 768px) {
+  #outer-wrapper {
+    padding: 10px 8px 18px;
+  }
+
+  #header-wrapper {
+    padding: 10px 12px;
+  }
+
+  #header h1 {
+    padding: 4px 6px 0;
+    font-size: 165%;
+  }
+
+  #header .description {
+    padding: 4px 6px;
+    font-size: 95%;
+  }
+
+  #content-wrapper {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin: 12px 0;
+  }
+
+  #main-wrapper {
+    padding: 8px 0 10px;
+  }
+
+  .main .widget {
+    padding: 0 8px;
+  }
+
+  h2.date-header {
+    margin: 0 12px;
+  }
+
+  .post {
+    margin: 0.3em 0 20px;
+    padding: 0 8px;
+  }
+
+  .post h3 {
+    padding: 5px 10px 5px 24px;
+    font-size: 125%;
+  }
+
+  .post h3::before {
+    inset-inline-start: 8px;
+  }
+
+  .post-body {
+    padding: 10px 10px 6px 12px;
+  }
+
+  .jump-link {
+    padding: 0 10px 8px 12px;
+  }
+
+  .post-footer {
+    padding: 5px 10px 5px 12px;
+  }
+
+  #comments {
+    margin: -20px 8px 0;
+  }
+
+  #comments h4 {
+    padding: 0 10px 4px 12px;
+  }
+
+  .comment-form {
+    padding: 0 10px;
+  }
+
+  #back2Top {
+    right: 14px;
+    bottom: 18px;
+  }
+}
+
+/* Blogger Layout Editor Wireframe Tweaks
+----------------------------------------------- */
+body#layout #outer-wrapper {
+  width: 740px;
+  padding: 0;
+}
+
+body#layout #content-wrapper {
+  display: flex;
+  gap: 12px;
+}
+
+body#layout #main-wrapper {
+  flex: 1 1 auto;
+}
+
+body#layout #sidebar-wrapper {
+  flex: 0 0 240px;
+}
+      ]]></b:skin>
+   </head>
+   <body>
+      <div id='outer-wrapper'>
+         <header id='header-wrapper'>
+            <b:section class='header' id='header' maxwidgets='1'>
+              <b:widget id='Header1' locked='true' title='This Blog is Untitled (Header)' type='Header' version='1'>
+                <b:widget-settings>
+                  <b:widget-setting name='displayUrl'/>
+                  <b:widget-setting name='displayHeight'>0</b:widget-setting>
+                  <b:widget-setting name='sectionWidth'>-1</b:widget-setting>
+                  <b:widget-setting name='useImage'>false</b:widget-setting>
+                  <b:widget-setting name='shrinkToFit'>false</b:widget-setting>
+                  <b:widget-setting name='imagePlacement'>BEHIND</b:widget-setting>
+                  <b:widget-setting name='displayWidth'>0</b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main'>
+                     <b:if cond='data:useImage'>
+                        <b:if cond='data:imagePlacement == &quot;BEHIND&quot;'>
+                           <b:if cond='data:mobile'>
+                              <div id='header-inner'>
+                                 <div class='titlewrapper' style='background: transparent'>
+                                    <h1 class='title' style='background: transparent; border-width: 0px'>
+                                       <b:include name='title'/>
+                                    </h1>
+                                 </div>
+                                 <b:include name='description'/>
+                              </div>
+                              <b:else/>
+                              <div expr:style='&quot;background-image: url(\&quot;&quot; + data:sourceUrl + &quot;\&quot;); &quot; + &quot;background-position: &quot; + data:backgroundPositionStyleStr + &quot;; &quot; + data:widthStyleStr + &quot;min-height: &quot; + data:height + &quot;background-repeat: no-repeat; &quot;' id='header-inner'>
+                                 <div class='titlewrapper' style='background: transparent'>
+                                    <h1 class='title' style='background: transparent; border-width: 0px'>
+                                       <b:include name='title'/>
+                                    </h1>
+                                 </div>
+                                 <b:include name='description'/>
+                              </div>
+                           </b:if>
+                           <b:else/>
+                           <div id='header-inner'>
+                              <a expr:href='data:blog.homepageUrl' style='display: block'>
+                              <img expr:alt='data:title' expr:height='data:height' expr:id='data:widget.instanceId + &quot;_headerimg&quot;' expr:src='data:sourceUrl' expr:width='data:width' style='display: block'/>
+                              </a>
+                              <b:if cond='data:imagePlacement == &quot;BEFORE_DESCRIPTION&quot;'>
+                                 <b:include name='description'/>
+                              </b:if>
+                           </div>
+                        </b:if>
+                        <b:else/>
+                        <div id='header-inner'>
+                           <div class='titlewrapper'>
+                              <h1 class='title'>
+                                 <b:include name='title'/>
+                              </h1>
+                           </div>
+                           <b:include name='description'/>
+                        </div>
+                     </b:if>
+                  </b:includable>
+                <b:includable id='description'>
+                     <div class='descriptionwrapper'>
+                        <p class='description'>
+                           <span>
+                              <data:description/>
+                           </span>
+                        </p>
+                     </div>
+                  </b:includable>
+                <b:includable id='shrinkToFitStyle'>
+  <style type='text/css'>
+    .header-widget-img-shrink-to-fit {
+      max-width: 100%;
+      height: auto;
+      object-fit: scale-down;
+    }
+  </style>
+</b:includable>
+                <b:includable id='title'>
+                     <b:tag cond='data:blog.url != data:blog.homepageUrl' expr:href='data:blog.homepageUrl' name='a'>
+                        <data:title/>
+                     </b:tag>
+                  </b:includable>
+              </b:widget>
+            </b:section>
+         </header>
+
+         <b:section class='crosscol' id='crosscol'/>
+
+         <div id='content-wrapper'>
+            <main id='main-wrapper'>
+               <b:section class='main' id='main' showaddelement='no'>
+                 <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='1'>
+                   <b:widget-settings>
+                     <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+                     <b:widget-setting name='showShareButtons'>false</b:widget-setting>
+                     <b:widget-setting name='authorLabel'>By</b:widget-setting>
+                     <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+                     <b:widget-setting name='showAuthor'>true</b:widget-setting>
+                     <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+                     <b:widget-setting name='reactionsLabel'/>
+                     <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+                     <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+                     <b:widget-setting name='showLabels'>true</b:widget-setting>
+                     <b:widget-setting name='showLocation'>true</b:widget-setting>
+                     <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+                     <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+                     <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+                     <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+                     <b:widget-setting name='showReactions'>false</b:widget-setting>
+                   </b:widget-settings>
+                   <b:includable id='main' var='top'>
+                        <b:if cond='!data:mobile'>
+                           <!-- posts -->
+                           <div class='blog-posts hfeed'>
+                              <b:include data='top' name='status-message'/>
+                              <b:loop values='data:posts' var='post'>
+                                 <b:if cond='data:post.isDateStart and not data:post.isFirstPost'>
+                                    &lt;/div&gt;&lt;/div&gt;
+                                 </b:if>
+                                 <b:if cond='data:post.isDateStart'>
+                                    &lt;div class=&quot;date-outer&quot;&gt;
+                                 </b:if>
+                                 <b:if cond='data:post.dateHeader'>
+                                    <h2 class='date-header'>
+                                       <span>
+                                          <data:post.dateHeader/>
+                                       </span>
+                                    </h2>
+                                 </b:if>
+                                 <b:if cond='data:post.isDateStart'>
+                                    &lt;div class=&quot;date-posts&quot;&gt;
+                                 </b:if>
+                                 <div class='post-outer'>
+                                    <b:include data='post' name='post'/>
+                                    <b:include cond='data:blog.pageType in {&quot;static_page&quot;,&quot;item&quot;}' data='post' name='comment_picker'/>
+                                 </div>
+                                 <!-- Ad -->
+                                 <b:if cond='data:post.includeAd'>
+                                    <div class='inline-ad'>
+                                       <data:adCode/>
+                                    </div>
+                                 </b:if>
+                              </b:loop>
+                              <b:if cond='data:numPosts != 0'>
+                                 &lt;/div&gt;&lt;/div&gt;
+                              </b:if>
+                           </div>
+                           <!-- navigation -->
+                           <b:include name='nextprev'/>
+                           <!-- feed links -->
+                           <b:include name='feedLinks'/>
+                           <b:else/>
+                           <b:include name='mobile-main'/>
+                        </b:if>
+                     </b:includable>
+                   <b:includable id='backlinkDeleteIcon' var='backlink'/>
+                   <b:includable id='backlinks' var='post'/>
+                   <b:includable id='comment-form' var='post'>
+                        <div class='comment-form'>
+                           <a name='comment-form'/>
+                              <b:if cond='data:mobile'>
+                                 <h4 id='comment-post-message'>
+                           <a expr:id='data:widget.instanceId + &quot;_comment-editor-toggle-link&quot;' href='javascript:void(0)'><data:postCommentMsg/></a></h4>
+                           <p><data:blogCommentMessage/></p>
+                           <data:blogTeamBlogMessage/>
+                           <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+                           <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight' frameborder='0' id='comment-editor' name='comment-editor' src='' style='display: none' width='100%'/>
+                           <b:else/>
+                           <h4 id='comment-post-message'><data:postCommentMsg/></h4>
+                           <p><data:blogCommentMessage/></p>
+                           <data:blogTeamBlogMessage/>
+                           <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+                           <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+                           </b:if>
+                           <data:post.cmtfpIframe/>
+                           <script type='text/javascript'>
+                              BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+                           </script>
+                        </div>
+                     </b:includable>
+                   <b:includable id='commentDeleteIcon' var='comment'>
+                     <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+                     <b:if cond='data:showCmtPopup'>
+                     <div class='goog-toggle-button'>
+                     <div class='goog-inline-block comment-action-icon'/>
+                     </div>
+                     <b:else/>
+                     <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:top.deleteCommentMsg'>
+                     <span aria-hidden='true' class='icon-delete'/>
+                     </a>
+                     </b:if>
+                     </span>
+                     </b:includable>
+                   <b:includable id='comment_count_picker' var='post'>
+                     <a class='comment-link' expr:href='data:post.addCommentUrl' expr:onclick='data:post.addCommentOnclick'>
+                     <data:post.commentLabelFull/>:
+                     </a>
+                     </b:includable>
+                   <b:includable id='comment_picker' var='post'>
+                     <b:if cond='data:post.showThreadedComments'>
+                     <b:include data='post' name='threaded_comments'/>
+                     <b:else/>
+                     <b:include data='post' name='comments'/>
+                     </b:if>
+                     </b:includable>
+                   <b:includable id='comments' var='post'>
+                     <div class='comments' id='comments'>
+                     <a name='comments'/>
+                     <b:if cond='data:post.allowComments'>
+                     <h4><data:post.commentLabelFull/>:</h4>
+                     <b:if cond='data:post.commentPagingRequired'>
+                     <span class='paging-control-container'>
+                     <b:if cond='data:post.hasOlderLinks'>
+                     <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'><data:post.oldestLinkText/></a>
+                     &#160;
+                     <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'><data:post.olderLinkText/></a>
+                     &#160;
+                     </b:if>
+                     <data:post.commentRangeText/>
+                     <b:if cond='data:post.hasNewerLinks'>
+                     &#160;
+                     <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'><data:post.newerLinkText/></a>
+                     &#160;
+                     <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'><data:post.newestLinkText/></a>
+                     </b:if>
+                     </span>
+                     </b:if>
+                     <div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+                     <dl expr:class='data:post.avatarIndentClass' id='comments-block'>
+                     <b:loop values='data:post.comments' var='comment'>
+                     <dt expr:class='&quot;comment-author &quot; + data:comment.authorClass' expr:id='data:comment.anchorName'>
+                     <b:if cond='data:comment.favicon'>
+                     <img expr:src='data:comment.favicon' height='16px' style='margin-bottom:-2px;' width='16px'/>
+                     </b:if>
+                     <a expr:name='data:comment.anchorName'/>
+                     <b:if cond='data:blog.enabledCommentProfileImages'>
+                     <data:comment.authorAvatarImage/>
+                     </b:if>
+                     <b:if cond='data:comment.authorUrl'>
+                     <a expr:href='data:comment.authorUrl' rel='nofollow'><data:comment.author/></a>
+                     <b:else/>
+                     <data:comment.author/>
+                     </b:if>
+                     <data:commentPostedByMsg/>
+                     </dt>
+                     <dd class='comment-body' expr:id='data:widget.instanceId + data:comment.cmtBodyIdPostfix'>
+                     <b:if cond='data:comment.isDeleted'>
+                     <span class='deleted-comment'><data:comment.body/></span>
+                     <b:else/>
+                     <p>
+                     <data:comment.body/>
+                     </p>
+                     </b:if>
+                     </dd>
+                     <dd class='comment-footer'>
+                     <span class='comment-timestamp'>
+                     <a expr:href='data:comment.url' title='comment permalink'>
+                     <data:comment.timestamp/>
+                     </a>
+                     <b:include data='comment' name='commentDeleteIcon'/>
+                     </span>
+                     </dd>
+                     </b:loop>
+                     </dl>
+                     </div>
+                     <b:if cond='data:post.commentPagingRequired'>
+                     <span class='paging-control-container'>
+                     <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'>
+                     <data:post.oldestLinkText/>
+                     </a>
+                     <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'>
+                     <data:post.olderLinkText/>
+                     </a>
+                     &#160;
+                     <data:post.commentRangeText/>
+                     &#160;
+                     <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'>
+                     <data:post.newerLinkText/>
+                     </a>
+                     <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'>
+                     <data:post.newestLinkText/>
+                     </a>
+                     </span>
+                     </b:if>
+                     <p class='comment-footer'>
+                     <b:if cond='data:post.embedCommentForm'>
+                     <b:if cond='data:post.allowNewComments'>
+                     <b:include data='post' name='comment-form'/>
+                     <b:else/>
+                     <data:post.noNewCommentsText/>
+                     </b:if>
+                     <b:elseif cond='data:post.allowComments'/>
+                     <a expr:href='data:post.addCommentUrl' expr:onclick='data:post.addCommentOnclick'><data:postCommentMsg/></a>
+                     </b:if>
+                     </p>
+                     </b:if>
+                     <b:if cond='data:showCmtPopup'>
+                     <div id='comment-popup'>
+                     <iframe allowtransparency='true' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+                     </iframe>
+                     </div>
+                     </b:if>
+                     </div>
+                     </b:includable>
+                   <b:includable id='feedLinks'>
+                        <b:if cond='data:blog.pageType != &quot;item&quot;'>
+                           <!-- Blog feed links -->
+                           <b:if cond='data:feedLinks'>
+                              <div class='blog-feeds'>
+                                 <b:include data='feedLinks' name='feedLinksBody'/>
+                              </div>
+                           </b:if>
+                           <b:else/>
+                           <!--Post feed links -->
+                           <div class='post-feeds'>
+                              <b:loop values='data:posts' var='post'>
+                                 <b:include cond='data:post.allowComments and data:post.feedLinks' data='post.feedLinks' name='feedLinksBody'/>
+                              </b:loop>
+                           </div>
+                        </b:if>
+                     </b:includable>
+                   <b:includable id='feedLinksBody' var='links'>
+                        <div class='feed-links'>
+                           <data:feedLinksMsg/>
+                           <b:loop values='data:links' var='f'>
+                              <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'>
+                                 <data:f.name/>
+                                 (
+                                 <data:f.feedType/>
+                                 )
+                              </a>
+                           </b:loop>
+                        </div>
+                     </b:includable>
+                   <b:includable id='iframe_comments' var='post'>
+                        <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+                     </b:includable>
+                   <b:includable id='mobile-index-post' var='post'>
+                        <div class='mobile-date-outer date-outer'>
+                        <b:if cond='data:post.dateHeader'>
+                           <div class='date-header'>
+                              <span>
+                                 <data:post.dateHeader/>
+                              </span>
+                           </div>
+                        </b:if>
+                        <div class='mobile-post-outer'>
+                           <a expr:href='data:post.url'>
+                              <h3 class='mobile-index-title entry-title' itemprop='name'>
+                                 <data:post.title/>
+                              </h3>
+                              <div class='mobile-index-arrow'>&amp;rsaquo;</div>
+                              <div class='mobile-index-contents'>
+                                 <b:if cond='data:post.thumbnailUrl'>
+                                    <div class='mobile-index-thumbnail'>
+                                       <div class='Image'>
+                                          <img expr:src='data:post.thumbnailUrl'/>
+                                       </div>
+                                    </div>
+                                 </b:if>
+                                 <div class='post-body'>
+                                    <b:if cond='data:post.snippet'>
+                                       <data:post.snippet/>
+                                    </b:if>
+                                 </div>
+                              </div>
+                              <div style='clear: both;'/>
+                           </a>
+                           <div class='mobile-index-comment'>
+                           <b:include cond='data:blog.pageType != &quot;static_page&quot; and data:post.allowComments and data:post.numComments != 0' data='post' name='comment_count_picker'/>
+                           </div>
+                           </div>
+                        </div>
+                     </b:includable>
+                   <b:includable id='mobile-main' var='top'>
+                        <!-- posts -->
+                        <div class='blog-posts hfeed'>
+                           <b:include data='top' name='status-message'/>
+                           <b:if cond='data:blog.pageType == &quot;index&quot;'>
+                              <b:loop values='data:posts' var='post'>
+                                 <b:include data='post' name='mobile-index-post'/>
+                              </b:loop>
+                              <b:else/>
+                              <b:loop values='data:posts' var='post'>
+                                 <b:include data='post' name='mobile-post'/>
+                              </b:loop>
+                           </b:if>
+                        </div>
+                        <b:include name='mobile-nextprev'/>
+                     </b:includable>
+                   <b:includable id='mobile-nextprev'>
+                        <div class='blog-pager' id='blog-pager'>
+                           <b:if cond='data:newerPageUrl'>
+                              <div class='mobile-link-button' id='blog-pager-newer-link'>
+                                 <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:newerPageTitle'>&amp;lsaquo;</a>
+                              </div>
+                           </b:if>
+                           <b:if cond='data:olderPageUrl'>
+                              <div class='mobile-link-button' id='blog-pager-older-link'>
+                                 <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:olderPageTitle'>&amp;rsaquo;</a>
+                              </div>
+                           </b:if>
+                           <div class='mobile-link-button' id='blog-pager-home-link'>
+                              <a class='home-link' expr:href='data:blog.homepageUrl'>
+                                 <data:homeMsg/>
+                              </a>
+                           </div>
+                           <div class='mobile-desktop-link'>
+                              <a class='home-link' expr:href='data:desktopLinkUrl'>
+                                 <data:desktopLinkMsg/>
+                              </a>
+                           </div>
+                        </div>
+                        <div class='clear'/>
+                     </b:includable>
+                   <b:includable id='mobile-post' var='post'>
+                        <div class='date-outer'>
+                        <b:if cond='data:post.dateHeader'>
+                           <h2 class='date-header'>
+                              <span>
+                                 <data:post.dateHeader/>
+                              </span>
+                           </h2>
+                        </b:if>
+                        <div class='date-posts'>
+                        <div class='post-outer'>
+                           <div class='post hentry uncustomized-post-template' itemscope='itemscope' itemtype='http://schema.org/BlogPosting'>
+                              <b:if cond='data:post.thumbnailUrl'>
+                                 <meta expr:content='data:post.thumbnailUrl' itemprop='image_url'/>
+                              </b:if>
+                              <meta expr:content='data:blog.blogId' itemprop='blogId'/>
+                              <meta expr:content='data:post.id' itemprop='postId'/>
+                              <a expr:name='data:post.id'/>
+                                 <b:if cond='data:post.title'>
+                                    <h3 class='post-title entry-title' itemprop='name'>
+                                       <b:if cond='data:post.link'>
+                              <a expr:href='data:post.link'><data:post.title/></a>
+                              <b:elseif cond='data:post.url and data:blog.url != data:post.url'/>
+                              <a expr:href='data:post.url'><data:post.title/></a>
+                              <b:else/>
+                              <data:post.title/>
+                              </b:if>
+                              </h3>
+                              </b:if>
+                              <div class='post-header'>
+                                 <div class='post-header-line-1'/>
+                              </div>
+                              <div class='post-body entry-content' expr:id='&quot;post-body-&quot; + data:post.id' itemprop='articleBody'>
+                                 <data:post.body/>
+                                 <div style='clear: both;'/>
+                              </div>
+                              <div class='post-footer'>
+                                 <div class='post-footer-line post-footer-line-1'>
+                                    <span class='post-author vcard'>
+                                       <b:if cond='data:top.showAuthor'>
+                                          <b:if cond='data:post.authorProfileUrl'>
+                                             <span class='fn' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+                                                <meta expr:content='data:post.authorProfileUrl' itemprop='url'/>
+                                                <a expr:href='data:post.authorProfileUrl' rel='author' title='author profile'>
+                                                   <span itemprop='name'>
+                                                      <data:post.author/>
+                                                   </span>
+                                                </a>
+                                             </span>
+                                             <b:else/>
+                                             <span class='fn' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+                                                <span itemprop='name'>
+                                                   <data:post.author/>
+                                                </span>
+                                             </span>
+                                          </b:if>
+                                       </b:if>
+                                    </span>
+                                    <span class='post-timestamp'>
+                                       <b:if cond='data:top.showTimestamp'>
+                                          <data:top.timestampLabel/>
+                                          <b:if cond='data:post.url'>
+                                             <meta expr:content='data:post.url.canonical' itemprop='url'/>
+                                             <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+                                                <abbr class='published' expr:title='data:post.timestampISO8601' itemprop='datePublished'>
+                                                   <data:post.timestamp/>
+                                                </abbr>
+                                             </a>
+                                          </b:if>
+                                       </b:if>
+                                    </span>
+                                    <span class='post-comment-link'>
+                                       <b:include cond='data:blog.pageType not in {&quot;item&quot;,&quot;static_page&quot;} and data:post.allowComments' data='post' name='comment_count_picker'/>
+                                    </span>
+                                 </div>
+                                 <div class='post-footer-line post-footer-line-2'>
+                                    <b:if cond='data:top.showMobileShare'>
+                                       <div class='mobile-link-button goog-inline-block' id='mobile-share-button'>
+                                          <a href='javascript:void(0);'>
+                                             <data:shareMsg/>
+                                          </a>
+                                       </div>
+                                    </b:if>
+                                 </div>
+                              </div>
+                           </div>
+                           <b:include cond='data:blog.pageType in {&quot;static_page&quot;,&quot;item&quot;}' data='post' name='comment_picker'/>
+                        </div>
+                        </div>
+                        </div>
+                     </b:includable>
+                   <b:includable id='nextprev'>
+                        <div class='blog-pager' id='blog-pager'>
+                           <span id='blog-pager-newer-link'>
+                              <b:if cond='data:newerPageUrl'>
+                                 <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:newerPageTitle'>
+                                    <data:newerPageTitle/>
+                                 </a>
+                              </b:if>
+                           </span>
+                           <a class='home-link' expr:href='data:blog.homepageUrl'>
+                              <data:homeMsg/>
+                           </a>
+                           <span id='blog-pager-older-link'>
+                              <b:if cond='data:olderPageUrl'>
+                                 <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:olderPageTitle'>
+                                    <data:olderPageTitle/>
+                                 </a>
+                              </b:if>
+                           </span>
+                           <b:if cond='data:mobileLinkUrl'>
+                              <div class='blog-mobile-link'>
+                                 <a expr:href='data:mobileLinkUrl'>
+                                    <data:mobileLinkMsg/>
+                                 </a>
+                              </div>
+                           </b:if>
+                        </div>
+                     </b:includable>
+                   <b:includable id='post' var='post'>
+                        <div class='post hentry uncustomized-post-template' itemprop='blogPost' itemscope='itemscope' itemtype='http://schema.org/BlogPosting'>
+                        <b:if cond='data:post.firstImageUrl'>
+                           <meta expr:content='data:post.firstImageUrl' itemprop='image_url'/>
+                        </b:if>
+                        <meta expr:content='data:blog.blogId' itemprop='blogId'/>
+                        <meta expr:content='data:post.id' itemprop='postId'/>
+                        <a expr:name='data:post.id'/>
+                           <b:if cond='data:post.title'>
+                              <h3 class='post-title entry-title' itemprop='name'>
+                                 <b:if cond='data:post.link or (data:post.url and data:blog.url != data:post.url)'>
+                        <a expr:href='data:post.link ? data:post.link : data:post.url'><data:post.title/></a>
+                        <b:else/>
+                        <data:post.title/>
+                        </b:if>
+                        </h3>
+                        </b:if>
+                        <div class='post-header'>
+                           <div class='post-header-line-1'/>
+                        </div>
+                        <div class='post-body entry-content' expr:id='&quot;post-body-&quot; + data:post.id' expr:itemprop='(data:blog.metaDescription ? &quot;&quot; : &quot;description &quot;) + &quot;articleBody&quot;'>
+                           <data:post.body/>
+                           <div style='clear: both;'/>
+                        </div>
+                        <b:if cond='data:post.hasJumpLink'>
+                           <div class='jump-link'>
+                              <a expr:href='data:post.url + &quot;#more&quot;' expr:title='data:post.title'>
+                                 <data:post.jumpText/>
+                              </a>
+                           </div>
+                        </b:if>
+                        <div class='post-footer'>
+                           <div class='post-footer-line post-footer-line-1'>
+                              <span class='post-author vcard'>
+                                 <b:if cond='data:top.showAuthor'>
+                                    <data:top.authorLabel/>
+                                    <b:if cond='data:post.authorProfileUrl'>
+                                       <span class='fn' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+                                          <meta expr:content='data:post.authorProfileUrl' itemprop='url'/>
+                                          <a class='g-profile' expr:href='data:post.authorProfileUrl' rel='author' title='author profile'>
+                                             <span itemprop='name'>
+                                                <data:post.author/>
+                                             </span>
+                                          </a>
+                                       </span>
+                                       <b:else/>
+                                       <span class='fn' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+                                          <span itemprop='name'>
+                                             <data:post.author/>
+                                          </span>
+                                       </span>
+                                    </b:if>
+                                 </b:if>
+                              </span>
+                              <span class='post-timestamp'>
+                                 <b:if cond='data:top.showTimestamp'>
+                                    <data:top.timestampLabel/>
+                                    <b:if cond='data:post.url'>
+                                       <meta expr:content='data:post.url.canonical' itemprop='url'/>
+                                       <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+                                          <abbr class='published' expr:title='data:post.timestampISO8601' itemprop='datePublished'>
+                                             <data:post.timestamp/>
+                                          </abbr>
+                                       </a>
+                                    </b:if>
+                                 </b:if>
+                              </span>
+                              <span class='post-comment-link'>
+                                 <b:include cond='data:blog.pageType not in {&quot;item&quot;,&quot;static_page&quot;} and data:post.allowComments' data='post' name='comment_count_picker'/>
+                              </span>
+                              <span class='post-icons'>
+                                 <b:if cond='data:post.emailPostUrl'>
+                                    <span class='item-action'>
+                                    <a class='icon-action-link' expr:href='data:post.emailPostUrl' expr:title='data:top.emailPostMsg'>
+                                    <span aria-hidden='true' class='icon-email'/>
+                                    </a>
+                                    </span>
+                                 </b:if>
+                                 <b:include data='post' name='postQuickEdit'/>
+                              </span>
+                              <div class='post-share-buttons goog-inline-block'>
+                                 <b:include cond='data:post.sharePostUrl' data='post' name='shareButtons'/>
+                              </div>
+                           </div>
+                           <div class='post-footer-line post-footer-line-2'>
+                              <span class='post-labels'>
+                                 <b:if cond='data:top.showPostLabels and data:post.labels'>
+                                    <data:postLabelsLabel/>
+                                    <b:loop values='data:post.labels' var='label'>
+                                       <a expr:href='data:label.url' rel='tag'>
+                                          <data:label.name/>
+                                       </a>
+                                       <b:if cond='not data:label.isLast'>,</b:if>
+                                    </b:loop>
+                                 </b:if>
+                              </span>
+                           </div>
+                           <div class='post-footer-line post-footer-line-3'>
+                              <span class='post-location'>
+                                 <b:if cond='data:top.showLocation and data:post.location'>
+                                    <data:postLocationLabel/>
+                                    <a expr:href='data:post.location.mapsUrl' target='_blank'>
+                                       <data:post.location.name/>
+                                    </a>
+                                 </b:if>
+                              </span>
+                           </div>
+                           <b:if cond='data:post.authorAboutMe'>
+                              <div class='author-profile' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+                                 <b:if cond='data:post.authorPhoto.url'>
+                                    <img expr:src='data:post.authorPhoto.url' itemprop='image' width='50px'/>
+                                 </b:if>
+                                 <div>
+                                    <a class='g-profile' expr:href='data:post.authorProfileUrl' itemprop='url' rel='author' title='author profile'>
+                                       <span itemprop='name'>
+                                          <data:post.author/>
+                                       </span>
+                                    </a>
+                                 </div>
+                                 <span itemprop='description'>
+                                    <data:post.authorAboutMe/>
+                                 </span>
+                              </div>
+                           </b:if>
+                        </div>
+                        </div>
+                     </b:includable>
+                   <b:includable id='postQuickEdit' var='post'>
+                     <b:if cond='data:post.editUrl'>
+                     <span expr:class='&quot;item-control &quot; + data:post.adminClass'>
+                     <a class='icon-action-link quick-edit-link' expr:href='data:post.editUrl' expr:title='data:top.editPostMsg'>
+                     <span aria-hidden='true' class='icon-edit'/>
+                     </a>
+                     </span>
+                     </b:if>
+                     </b:includable>
+                   <b:includable id='shareButtons' var='post'>
+                     <b:if cond='data:top.showEmailButton'><a class='goog-inline-block share-button sb-email' expr:href='data:post.sharePostUrl + &quot;&amp;target=email&quot;' expr:title='data:top.emailThisMsg' target='_blank'><span class='share-button-link-text'><data:top.emailThisMsg/></span></a></b:if><b:if cond='data:top.showBlogThisButton'><a class='goog-inline-block share-button sb-blog' expr:href='data:post.sharePostUrl + &quot;&amp;target=blog&quot;' expr:onclick='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=270,width=475\&quot;); return false;&quot;' expr:title='data:top.blogThisMsg' target='_blank'><span class='share-button-link-text'><data:top.blogThisMsg/></span></a></b:if><b:if cond='data:top.showTwitterButton'><a class='goog-inline-block share-button sb-twitter' expr:href='data:post.sharePostUrl + &quot;&amp;target=twitter&quot;' expr:title='data:top.shareToTwitterMsg' target='_blank'><span class='share-button-link-text'><data:top.shareToTwitterMsg/></span></a></b:if><b:if cond='data:top.showFacebookButton'><a class='goog-inline-block share-button sb-facebook' expr:href='data:post.sharePostUrl + &quot;&amp;target=facebook&quot;' expr:onclick='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' expr:title='data:top.shareToFacebookMsg' target='_blank'><span class='share-button-link-text'><data:top.shareToFacebookMsg/></span></a></b:if><b:if cond='data:top.showPinterestButton'><a class='goog-inline-block share-button sb-pinterest' expr:href='data:post.sharePostUrl + &quot;&amp;target=pinterest&quot;' expr:title='data:top.shareToPinterestMsg' target='_blank'><span class='share-button-link-text'><data:top.shareToPinterestMsg/></span></a></b:if>
+                     </b:includable>
+                   <b:includable id='status-message'>
+                     <b:if cond='data:navMessage'>
+                     <div class='status-msg-wrap'>
+                     <div class='status-msg-body'>
+                     <data:navMessage/>
+                     </div>
+                     <div class='status-msg-border'>
+                     <div class='status-msg-bg'>
+                     <div class='status-msg-hidden'><data:navMessage/></div>
+                     </div>
+                     </div>
+                     </div>
+                     <div style='clear: both;'/>
+                     </b:if>
+                     </b:includable>
+                   <b:includable id='threaded-comment-form' var='post'>
+                     <div class='comment-form'>
+                     <a name='comment-form'/>
+                     <b:if cond='data:mobile'>
+                     <p><data:blogCommentMessage/></p>
+                     <data:blogTeamBlogMessage/>
+                     <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+                     <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight' frameborder='0' id='comment-editor' name='comment-editor' src='' style='display: none' width='100%'/>
+                     <b:else/>
+                     <p><data:blogCommentMessage/></p>
+                     <data:blogTeamBlogMessage/>
+                     <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+                     <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+                     </b:if>
+                     <data:post.cmtfpIframe/>
+                     <script type='text/javascript'>
+                        BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+                     </script>
+                     </div>
+                     </b:includable>
+                   <b:includable id='threaded_comment_js' var='post'>
+                     <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+                        <script type='text/javascript'>
+                          (function() {
+                            var items = <data:post.commentJso/>;
+                            var msgs = <data:post.commentMsgs/>;
+                            var config = <data:post.commentConfig/>;
+                        
+                        // <![CDATA[
+                            var cursor = null;
+                            if (items && items.length > 0) {
+                              cursor = parseInt(items[items.length - 1].timestamp) + 1;
+                            }
+                        
+                            var bodyFromEntry = function(entry) {
+                              var text = (entry &&
+                                          ((entry.content && entry.content.$t) ||
+                                           (entry.summary && entry.summary.$t))) ||
+                                  '';
+                              if (entry && entry.gd$extendedProperty) {
+                                for (var k in entry.gd$extendedProperty) {
+                                  if (entry.gd$extendedProperty[k].name == 'blogger.contentRemoved') {
+                                    return '<span class="deleted-comment">' + text + '</span>';
+                                  }
+                                }
+                              }
+                              return text;
+                            }
+                        
+                            var parse = function(data) {
+                              cursor = null;
+                              var comments = [];
+                              if (data && data.feed && data.feed.entry) {
+                                for (var i = 0, entry; entry = data.feed.entry[i]; i++) {
+                                  var comment = {};
+                                  var id = /blog-(\d+).post-(\d+)/.exec(entry.id.$t);
+                                  comment.id = id ? id[2] : null;
+                                  comment.body = bodyFromEntry(entry);
+                                  comment.timestamp = Date.parse(entry.published.$t) + '';
+                                  if (entry.author && entry.author.constructor === Array) {
+                                    var auth = entry.author[0];
+                                    if (auth) {
+                                      comment.author = {
+                                        name: (auth.name ? auth.name.$t : undefined),
+                                        profileUrl: (auth.uri ? auth.uri.$t : undefined),
+                                        avatarUrl: (auth.gd$image ? auth.gd$image.src : undefined)
+                                      };
+                                    }
+                                  }
+                                  if (entry.link) {
+                                    if (entry.link[2]) {
+                                      comment.link = comment.permalink = entry.link[2].href;
+                                    }
+                                    if (entry.link[3]) {
+                                      var pid = /.*comments\/default\/(\d+)\?.*/.exec(entry.link[3].href);
+                                      if (pid && pid[1]) {
+                                        comment.parentId = pid[1];
+                                      }
+                                    }
+                                  }
+                                  comment.deleteclass = 'item-control blog-admin';
+                                  if (entry.gd$extendedProperty) {
+                                    for (var k in entry.gd$extendedProperty) {
+                                      if (entry.gd$extendedProperty[k].name == 'blogger.itemClass') {
+                                        comment.deleteclass += ' ' + entry.gd$extendedProperty[k].value;
+                                      } else if (entry.gd$extendedProperty[k].name == 'blogger.displayTime') {
+                                        comment.displayTime = entry.gd$extendedProperty[k].value;
+                                      }
+                                    }
+                                  }
+                                  comments.push(comment);
+                                }
+                              }
+                              return comments;
+                            };
+                        
+                            var paginator = function(callback) {
+                              if (hasMore()) {
+                                var url = config.feed + '?alt=json&v=2&orderby=published&reverse=false&max-results=50';
+                                if (cursor) {
+                                  url += '&published-min=' + new Date(cursor).toISOString();
+                                }
+                                window.bloggercomments = function(data) {
+                                  var parsed = parse(data);
+                                  cursor = parsed.length < 50 ? null
+                                      : parseInt(parsed[parsed.length - 1].timestamp) + 1
+                                  callback(parsed);
+                                  window.bloggercomments = null;
+                                }
+                                url += '&callback=bloggercomments';
+                                var script = document.createElement('script');
+                                script.type = 'text/javascript';
+                                script.src = url;
+                                document.getElementsByTagName('head')[0].appendChild(script);
+                              }
+                            };
+                            var hasMore = function() {
+                              return !!cursor;
+                            };
+                            var getMeta = function(key, comment) {
+                              if ('iswriter' == key) {
+                                var matches = !!comment.author
+                                    && comment.author.name == config.authorName
+                                    && comment.author.profileUrl == config.authorUrl;
+                                return matches ? 'true' : '';
+                              } else if ('deletelink' == key) {
+                                return config.baseUri + '/delete-comment.g?blogID='
+                                     + config.blogId + '&postID=' + comment.id;
+                              } else if ('deleteclass' == key) {
+                                return comment.deleteclass;
+                              }
+                              return '';
+                            };
+                        
+                            var replybox = null;
+                            var replyUrlParts = null;
+                            var replyParent = undefined;
+                        
+                            var onReply = function(commentId, domId) {
+                              if (replybox == null) {
+                                replybox = document.getElementById('comment-editor');
+                                if (replybox != null) {
+                                  replybox.height = '250px';
+                                  replybox.style.display = 'block';
+                                  replyUrlParts = replybox.src.split('#');
+                                }
+                              }
+                              if (replybox && (commentId !== replyParent)) {
+                                replybox.src = '';
+                                document.getElementById(domId).insertBefore(replybox, null);
+                                replybox.src = replyUrlParts[0]
+                                    + (commentId ? '&parentID=' + commentId : '')
+                                    + '#' + replyUrlParts[1];
+                                replyParent = commentId;
+                              }
+                            };
+                        
+                            var hash = (window.location.hash || '#').substring(1);
+                            var startThread, targetComment;
+                            if (/^comment-form_/.test(hash)) {
+                              startThread = hash.substring('comment-form_'.length);
+                            } else if (/^c[0-9]+$/.test(hash)) {
+                              targetComment = hash.substring(1);
+                            }
+                        
+                            var configJso = {
+                              'maxDepth': config.maxThreadDepth
+                            };
+                            var provider = {
+                              'id': config.postId,
+                              'data': items,
+                              'loadNext': paginator,
+                              'hasMore': hasMore,
+                              'getMeta': getMeta,
+                              'onReply': onReply,
+                              'rendered': true,
+                              'initComment': targetComment,
+                              'initReplyThread': startThread,
+                              'config': configJso,
+                              'messages': msgs
+                            };
+                        
+                            var render = function() {
+                              if (window.goog && window.goog.comments) {
+                                var holder = document.getElementById('comment-holder');
+                                window.goog.comments.render(holder, provider);
+                              }
+                            };
+                        
+                            if (window.goog && window.goog.comments) {
+                              render();
+                            } else {
+                              window.goog = window.goog || {};
+                              window.goog.comments = window.goog.comments || {};
+                              window.goog.comments.loadQueue = window.goog.comments.loadQueue || [];
+                              window.goog.comments.loadQueue.push(render);
+                            }
+                          })();
+                        // ]]>
+                     </script>
+                     </b:includable>
+                   <b:includable id='threaded_comments' var='post'>
+                     <div class='comments' id='comments'>
+                     <a name='comments'/>
+                     <h4><data:post.commentLabelFull/>:</h4>
+                     <div class='comments-content'>
+                     <b:include cond='data:post.embedCommentForm' data='post' name='threaded_comment_js'/>
+                     <div id='comment-holder'>
+                     <data:post.commentHtml/>
+                     </div>
+                     </div>
+                     <p class='comment-footer'>
+                     <b:if cond='data:post.allowNewComments'>
+                     <b:include data='post' name='threaded-comment-form'/>
+                     <b:else/>
+                     <data:post.noNewCommentsText/>
+                     </b:if>
+                     </p>
+                     <b:if cond='data:showCmtPopup'>
+                     <div id='comment-popup'>
+                     <iframe allowtransparency='true' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+                     </iframe>
+                     </div>
+                     </b:if>
+                     <div id='backlinks-container'>
+                     <div expr:id='data:widget.instanceId + &quot;_backlinks-container&quot;'>
+                     </div>
+                     </div>
+                     </div>
+                     </b:includable>
+                 </b:widget>
+               </b:section>
+            </main>
+
+            <aside id='sidebar-wrapper'>
+               <b:section class='sidebar' id='sidebartop'>
+                 <b:widget id='Profile2' locked='false' title='About Me' type='Profile' version='1'>
+                   <b:widget-settings>
+                     <b:widget-setting name='showaboutme'>true</b:widget-setting>
+                     <b:widget-setting name='showlocation'>false</b:widget-setting>
+                   </b:widget-settings>
+                   <b:includable id='main'>
+                     <b:if cond='data:title != &quot;&quot;'>
+                     <h2><data:title/></h2>
+                     </b:if>
+                     <div class='widget-content'>
+                     <b:if cond='data:team'>
+                     <ul>
+                     <b:loop values='data:authors' var='i'>
+                     <li><a class='profile-name-link g-profile' expr:href='data:i.userUrl' expr:style='&quot;background-image: url(&quot; + data:i.profileLogo + &quot;);&quot;'><data:i.display-name/></a></li>
+                     </b:loop>
+                     </ul>
+                     <b:else/>
+                     <b:if cond='data:photo.url != &quot;&quot;'>
+                     <a expr:href='data:userUrl'><img class='profile-img' expr:alt='data:messages.myPhoto' expr:height='data:photo.height' expr:src='data:photo.url' expr:width='data:photo.width'/></a>
+                     </b:if>
+                     <dl class='profile-datablock'>
+                     <dt class='profile-data'>
+                     <a class='profile-name-link g-profile' expr:href='data:userUrl' expr:style='&quot;background-image: url(&quot; + data:profileLogo + &quot;);&quot;' rel='author'>
+                     <data:displayname/>
+                     </a>
+                     </dt>
+                     <b:if cond='data:showlocation'>
+                     <dd class='profile-data'><data:location/></dd>
+                     </b:if>
+                     <b:if cond='data:aboutme != &quot;&quot;'><dd class='profile-textblock'><data:aboutme/></dd></b:if>
+                     </dl>
+                     <a class='profile-link' expr:href='data:userUrl' rel='author'><data:viewProfileMsg/></a>
+                     </b:if>
+                     <b:include name='quickedit'/>
+                     </div>
+                   </b:includable>
+                 </b:widget>
+               </b:section>
+
+               <b:section class='sidebar' id='sidebar' preferred='yes'>
+                 <b:widget id='BlogSearch1' locked='false' title='Search This Blog' type='BlogSearch' version='1'>
+                   <b:includable id='main'>
+                        <b:if cond='data:title != &quot;&quot;'>
+                           <h2 class='title'>
+                              <data:title/>
+                           </h2>
+                        </b:if>
+                        <div class='widget-content'>
+                           <div expr:id='data:widget.instanceId + &quot;_form&quot;'>
+                              <form class='gsc-search-box' expr:action='data:blog.searchUrl'>
+                                 <b:attr cond='not data:view.isPreview' name='target' value='_top'/>
+                                 <table cellpadding='0' cellspacing='0' class='gsc-search-box'>
+                                    <tbody>
+                                       <tr>
+                                          <td class='gsc-input'>
+                                             <input autocomplete='off' class='gsc-input' expr:value='data:view.isSearch ? data:view.search.query.escaped : &quot;&quot;' name='q' size='10' title='search' type='text'/>
+                                          </td>
+                                          <td class='gsc-search-button'>
+                                             <input class='gsc-search-button' expr:value='data:messages.search' title='search' type='submit'/>
+                                          </td>
+                                       </tr>
+                                    </tbody>
+                                 </table>
+                              </form>
+                           </div>
+                        </div>
+                        <b:include name='quickedit'/>
+                     </b:includable>
+                   <b:includable id='searchSubmit'>
+                        <input class='search-action flat-button' expr:value='data:messages.search.escaped' type='submit'/>
+                     </b:includable>
+                 </b:widget>
+                 <b:widget id='BlogArchive1' locked='false' title='Archive' type='BlogArchive' version='1'>
+                   <b:widget-settings>
+                     <b:widget-setting name='showStyle'>HIERARCHY</b:widget-setting>
+                     <b:widget-setting name='yearPattern'>yyyy</b:widget-setting>
+                     <b:widget-setting name='showWeekEnd'>true</b:widget-setting>
+                     <b:widget-setting name='monthPattern'>MM</b:widget-setting>
+                     <b:widget-setting name='dayPattern'>MMM dd</b:widget-setting>
+                     <b:widget-setting name='weekPattern'>MM/dd</b:widget-setting>
+                     <b:widget-setting name='chronological'>true</b:widget-setting>
+                     <b:widget-setting name='showPosts'>true</b:widget-setting>
+                     <b:widget-setting name='frequency'>MONTHLY</b:widget-setting>
+                   </b:widget-settings>
+                   <b:includable id='main' var='this'>
+                        <b:attr cond='data:view.isArchive' name='open' value='open'/>
+                        <b:with value='true' var='renderAsDetails'>
+                           <b:with value='data:messages.archive' var='defaultTitle'>
+                              <b:include name='super.main'/>
+                           </b:with>
+                        </b:with>
+                     </b:includable>
+                   <b:includable id='flat'>
+                        <b:include data='{ buttonClass: &quot;pill-button&quot;, items: data:this.data, itemSet: &quot;data&quot;, itemsMarkup: &quot;super.flat&quot; }' name='extendableItems'/>
+                     </b:includable>
+                   <b:includable id='hierarchy'>
+                        <b:include data='{ buttonClass: &quot;pill-button&quot;, limit: 1, items: data:this.data, itemSet: &quot;data&quot;, itemsMarkup: &quot;super.hierarchy&quot; }' name='extendableItems'/>
+                     </b:includable>
+                   <b:includable id='interval' var='intervalData'>
+                        <b:loop values='data:intervalData' var='interval'>
+                           <ul class='hierarchy'>
+                              <li expr:class='&quot;archivedate &quot; + data:interval.expclass'>
+                                 <b:include cond='data:interval.toggleId' data='interval' name='toggle'/>
+                                 <a class='post-count-link' expr:href='data:interval.url'>
+                                    <data:interval.name/>
+                                 </a>
+                                 <span class='post-count' dir='ltr'>
+                                    (<data:interval.post-count/>)
+                                 </span>
+                                 <b:include cond='data:interval.data' data='interval.data' name='interval'/>
+                                 <b:include cond='data:interval.posts' data='interval.posts' name='posts'/>
+                              </li>
+                           </ul>
+                        </b:loop>
+                     </b:includable>
+                   <b:includable id='menu' var='data'>
+                        <select expr:id='data:widget.instanceId + &quot;_ArchiveMenu&quot;'>
+                           <option value=''>
+                              <data:title/>
+                           </option>
+                           <b:loop values='data:data' var='i'>
+                              <option expr:value='data:i.url'>
+                                 <data:i.name/> (<data:i.post-count/>)
+                              </option>
+                           </b:loop>
+                        </select>
+                     </b:includable>
+                   <b:includable id='posts' var='posts'>
+                        <ul class='posts'>
+                           <b:loop values='data:posts' var='post'>
+                              <li>
+                                 <a expr:href='data:post.url'>
+                                    <data:post.title/>
+                                 </a>
+                              </li>
+                           </b:loop>
+                        </ul>
+                     </b:includable>
+                   <b:includable id='toggle' var='interval'>
+                        <a class='toggle' href='javascript:void(0)'>
+                           <span expr:class='&quot;zippy&quot; + (data:interval.expclass == &quot;expanded&quot; ? &quot; toggle-open&quot; : &quot;&quot;)'>
+                              <b:if cond='data:interval.expclass == &quot;expanded&quot;'>
+                                 &#9660;&#160;
+                                 <b:elseif cond='data:blog.languageDirection == &quot;rtl&quot;'/>
+                                 &#9668;&#160;
+                                 <b:else/>
+                                 &#9658;&#160;
+                              </b:if>
+                           </span>
+                        </a>
+                     </b:includable>
+                 </b:widget>
+                 <b:widget id='Label1' locked='false' title='Labels' type='Label' version='1'>
+                   <b:widget-settings>
+                     <b:widget-setting name='sorting'>ALPHA</b:widget-setting>
+                     <b:widget-setting name='display'>CLOUD</b:widget-setting>
+                     <b:widget-setting name='selectedLabelsList'/>
+                     <b:widget-setting name='showType'>ALL</b:widget-setting>
+                     <b:widget-setting name='showFreqNumbers'>false</b:widget-setting>
+                   </b:widget-settings>
+                   <b:includable id='main' var='this'>
+                        <b:attr cond='data:view.isLabelSearch' name='open' value='open'/>
+                        <b:with value='true' var='renderAsDetails'>
+                           <b:with value='data:messages.labels' var='defaultTitle'>
+                              <b:include name='super.main'/>
+                           </b:with>
+                        </b:with>
+                     </b:includable>
+                   <b:includable id='cloud'>
+                        <b:include data='{ buttonClass: &quot;pill-button&quot;, items: data:this.labels, itemSet: &quot;labels&quot;, itemsMarkup: &quot;super.cloud&quot; }' name='extendableItems'/>
+                     </b:includable>
+                   <b:includable id='list'>
+                        <b:include data='{ buttonClass: &quot;pill-button&quot;, items: data:this.labels, itemSet: &quot;labels&quot;, itemsMarkup: &quot;super.list&quot; }' name='extendableItems'/>
+                     </b:includable>
+                 </b:widget>
+                 <b:widget id='LinkList1' locked='false' title='Links' type='LinkList' version='1'>
+                   <b:widget-settings>
+                     <b:widget-setting name='sorting'>NONE</b:widget-setting>
+                     <b:widget-setting name='text-0'>My GitHub</b:widget-setting>
+                     <b:widget-setting name='link-0'>https://github.com/Shirui816</b:widget-setting>
+                   </b:widget-settings>
+                   <b:includable id='main'>
+                        <b:if cond='data:title != &quot;&quot;'>
+                           <h2>
+                              <data:title/>
+                           </h2>
+                        </b:if>
+                        <div class='widget-content'>
+                           <ul>
+                              <b:loop values='data:links' var='link'>
+                                 <li>
+                                    <a expr:href='data:link.target'>
+                                       <data:link.name/>
+                                    </a>
+                                 </li>
+                              </b:loop>
+                           </ul>
+                           <b:include name='quickedit'/>
+                        </div>
+                     </b:includable>
+                 </b:widget>
+                 <b:widget cond='!data:view.isPost' id='PageList1' locked='false' title='Pages' type='PageList' version='1'>
+                   <b:widget-settings>
+                     <b:widget-setting name='pageListJson'><![CDATA[{"home":{"href":"http://www.shirui.me/","position":0,"title":"Home"}}]]></b:widget-setting>
+                     <b:widget-setting name='homeTitle'>Home</b:widget-setting>
+                   </b:widget-settings>
+                   <b:includable id='main'>
+                        <b:if cond='data:title != &quot;&quot;'>
+                           <h2>
+                              <data:title/>
+                           </h2>
+                        </b:if>
+                        <div class='widget-content'>
+                           <b:if cond='data:mobile'>
+                              <select expr:id='data:widget.instanceId + &quot;_select&quot;'>
+                                 <b:loop values='data:links' var='link'>
+                                    <option expr:value='data:link.href'>
+                                       <b:attr cond='data:link.isCurrentPage' name='selected' value='selected'/>
+                                       <data:link.title/>
+                                    </option>
+                                 </b:loop>
+                              </select>
+                              <span class='pagelist-arrow'>&amp;#9660;</span>
+                              <b:else/>
+                              <ul>
+                                 <b:loop values='data:links' var='link'>
+                                    <li>
+                                       <b:class cond='data:link.isCurrentPage' name='selected'/>
+                                       <a expr:href='data:link.href'>
+                                          <data:link.title/>
+                                       </a>
+                                    </li>
+                                 </b:loop>
+                              </ul>
+                           </b:if>
+                           <b:include name='quickedit'/>
+                        </div>
+                     </b:includable>
+                   <b:includable id='content'>
+                        <div class='widget-content'>
+                           <b:include cond='data:widget.sectionId == &quot;page_list_top&quot;' name='overflowablePageList'/>
+                           <b:include cond='data:widget.sectionId != &quot;page_list_top&quot;' name='pageList'/>
+                        </div>
+                     </b:includable>
+                   <b:includable id='overflowButton'>
+                        <a>
+                           <data:messages.moreEllipsis/>
+                        </a>
+                     </b:includable>
+                 </b:widget>
+                 <b:widget id='HTML1' locked='false' title='License' type='HTML' version='1'>
+                   <b:widget-settings>
+                     <b:widget-setting name='content'><![CDATA[<center><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a></center><div text-align="center">This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.</div>]]></b:widget-setting>
+                   </b:widget-settings>
+                   <b:includable id='main'>
+                     <b:if cond='data:title != &quot;&quot;'>
+                     <h2 class='title'><data:title/></h2>
+                     </b:if>
+                     <div class='widget-content'>
+                     <data:content/>
+                     </div>
+                     <b:include name='quickedit'/>
+                   </b:includable>
+                 </b:widget>
+                 <b:widget id='BloggerButton1' locked='false' title='' type='BloggerButton' version='1'>
+                   <b:widget-settings>
+                     <b:widget-setting name='button'>https://resources.blogblog.com/html/buttons/blogger-simple-kahki.gif</b:widget-setting>
+                   </b:widget-settings>
+                   <b:includable id='main'>
+                     <div class='widget-content'>
+                     <a href='https://www.blogger.com'><img alt='Powered By Blogger' expr:src='data:fullButton'/></a>
+                     <b:include name='quickedit'/>
+                     </div>
+                   </b:includable>
+                 </b:widget>
+               </b:section>
+            </aside>
+         </div>
+
+         <footer id='footer-wrapper'>
+            <b:section class='footer' id='footer'>
+              <b:widget id='Attribution1' locked='false' title='' type='Attribution' version='1'>
+                <b:widget-settings>
+                  <b:widget-setting name='copyright'/>
+                </b:widget-settings>
+                <b:includable id='main'>
+                  <div class='widget-content' style='text-align: center;'>
+                    <b:if cond='data:attribution != &quot;&quot;'>
+                     <data:attribution/>
+                    </b:if>
+                  </div>
+                  <b:include name='quickedit'/>
+                </b:includable>
+              </b:widget>
+            </b:section>
+         </footer>
+      </div>
+
+      <a aria-label='Back to top' href='#' id='back2Top' title='Back to top'>Back2Top</a>
+      <script crossorigin='anonymous' integrity='sha512-9khQRAUBYEJDCDVP2yw3LRUQvjJ0Pjx0EShmaQjcHa6AXiOv6qHQu9lCAIR8O+/D8FtaCoJ2c0Tf9Xo7hYH01Q==' referrerpolicy='no-referrer' src='https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/components/prism-core.min.js'/>
+      <script crossorigin='anonymous' integrity='sha512-fTl/qcO1VgvKtOMApX2PdZzkziyr2stM65GYPLGuYMnuMm1z2JLJG6XVU7C/mR+E7xBUqCivykuhlzfqxXBXbg==' referrerpolicy='no-referrer' src='https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/plugins/autoloader/prism-autoloader.min.js'/>
+   </body>
+</html>
